@@ -1,0 +1,15 @@
+# Ignore the envBARO directory
+/envBARO/
+
+# Ignore BARO.db
+BARO.db
+
+# Ignore Python bytecode files in backend
+/backend/__pycache__/ 
+
+#ignore config.py
+/backend/config.py
+
+# ingnote samples folder
+backend\auth\samples
+
